@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Үнэлгээний үр дүн: түүхий show гаралт, тайлан (нууц hash, тохиргоо агуулж болно)
+runs/
+server.log
+*.log
+
+# Нууц мэдээлэл
+.env
+*.env
+
+dev.yaml
+.env.*
+_salt/
+*.pem
+*.key
+
+# Sensitive inventory and configuration
+samples/2_netmiko.yaml
+samples/3_ansible.yaml
+samples/4_normir_aldaatai.yaml
+samples/7_replay_dev.yaml
+samples/8_gns3_lab.yaml
+**/show_running_config.txt
+**/show_configuration_display_set.txt

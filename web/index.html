@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IPv6 Readiness — RIPE-772</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/static/app.css">
+</head>
+<body>
+<div class="bg" aria-hidden="true">
+  <svg viewBox="0 0 1440 560" preserveAspectRatio="none">
+    <path d="M0 250 L120 190 L230 230 L360 150 L470 210 L600 120 L720 200 L860 140 L990 215 L1120 160 L1250 230 L1360 180 L1440 210 L1440 560 L0 560Z" fill="rgba(70,80,108,.55)"/>
+    <path d="M0 330 L140 270 L260 310 L390 240 L520 300 L650 230 L780 300 L920 250 L1060 310 L1200 260 L1330 320 L1440 280 L1440 560 L0 560Z" fill="rgba(44,54,78,.75)"/>
+    <path d="M0 420 L160 370 L300 400 L460 350 L620 395 L780 360 L940 405 L1100 365 L1260 410 L1440 380 L1440 560 L0 560Z" fill="rgba(24,31,46,.92)"/>
+    <path d="M0 480 L200 455 L420 470 L640 448 L880 470 L1120 452 L1300 472 L1440 460 L1440 560 L0 560Z" fill="rgba(14,19,30,1)"/>
+  </svg>
+</div>
+
+<div class="wrap">
+  <header class="panel topbar">
+    <div class="brand">
+      <div class="logo" aria-hidden="true">v6</div>
+      <div>
+        <div class="hello">IPv6 Readiness</div>
+        <div class="sub">RIPE-772 based assessment · <span id="today"></span></div>
+      </div>
+    </div>
+    <nav class="tabs" aria-label="Main menu">
+      <a href="#/new" data-tab="new">New assessment</a>
+      <a href="#/history" data-tab="history">History</a>
+      <a href="#" data-tab="run" id="tabRun" class="off">Progress</a>
+      <a href="#" data-tab="report" id="tabReport" class="off">Tech Report</a>
+    </nav>
+    <div class="pills">
+      <div class="pill"><span>Last assessment</span><b id="lastRun">—</b></div>
+      <div class="pill"><span>Time</span><b id="clock">--:--</b></div>
+      <button class="round" id="btnRefresh" type="button" aria-label="Refresh">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-2.6-6.4"/><path d="M21 4v5h-5"/></svg>
+      </button>
+      <button class="round" id="btnStop" type="button" aria-label="Stop server" title="Stop server">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v9"/><path d="M6.3 7.3a8 8 0 1 0 11.4 0"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="view" aria-live="polite"></main>
+</div>
+<div class="toast" id="toast" role="status"></div>
+<script src="/static/app.js"></script>
+</body>
+</html>

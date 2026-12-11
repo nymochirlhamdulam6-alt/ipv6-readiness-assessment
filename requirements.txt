@@ -1,0 +1,7 @@
+salt>=3007,<3008      # 3008-д netmiko proxy модуль core-оос хасагдсан
+salt-sproxy
+netmiko
+paramiko<4           # Cisco IOS 15.x-ийн SHA1 kex (diffie-hellman-group14-sha1)
+pyyaml
+openpyxl
+setuptools<80
